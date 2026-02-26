@@ -1,0 +1,10 @@
+description = "建立詳細實作計畫 → superpowers:writing-plans (arg: 設計描述)"
+prompt = """
+Read and follow the writing-plans skill:
+!{cat .gemini/skills/writing-plans/SKILL.md}
+
+Feature/Design: {{args}}
+
+Save plan to: docs/plans/YYYY-MM-DD-<name>.md
+Include: bite-sized tasks, exact file paths, complete code snippets, commit-per-task instructions.
+"""

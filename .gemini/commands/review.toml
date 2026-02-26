@@ -1,0 +1,13 @@
+description = "代碼審查 → superpowers:requesting-code-review (arg: PR# 或 'staged')"
+prompt = """
+Read and follow the requesting-code-review skill:
+!{cat .gemini/skills/requesting-code-review/SKILL.md}
+
+Review target: {{args}}
+
+Staged changes:
+!{git diff --staged --stat 2>/dev/null || echo "No staged changes"}
+
+Quality gate status:
+!{bash scripts/quality-gate.sh 2>&1 | tail -15 || echo "quality-gate.sh not found"}
+"""

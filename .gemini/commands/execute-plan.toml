@@ -1,0 +1,11 @@
+description = "執行實作計畫 → superpowers:subagent-driven-development (arg: 計畫文件路徑)"
+prompt = """
+Read and follow the subagent-driven-development skill:
+!{cat .gemini/skills/subagent-driven-development/SKILL.md}
+
+Plan to execute: {{args}}
+
+Current state:
+!{git status --short}
+!{git log --oneline -5}
+"""

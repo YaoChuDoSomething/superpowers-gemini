@@ -1,0 +1,11 @@
+description = "執行完整品質檢查 (pytest+coverage, ruff, ty, radon)"
+prompt = """
+Run the full quality gate and analyze results:
+
+!{bash scripts/quality-gate.sh 2>&1}
+
+For failures:
+- Use systematic-debugging skill for root cause analysis
+- Use test-driven-development skill for TDD fixes
+- Re-run after fixes to confirm all checks pass
+"""

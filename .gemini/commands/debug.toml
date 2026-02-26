@@ -1,0 +1,10 @@
+description = "系統化除錯 → superpowers:systematic-debugging (arg: 問題描述)"
+prompt = """
+Read and follow the systematic-debugging skill:
+!{cat .gemini/skills/systematic-debugging/SKILL.md}
+
+Problem: {{args}}
+
+Recent error output:
+!{cat .agent/reports/*.log 2>/dev/null | tail -30 || echo "No recent logs found"}
+"""

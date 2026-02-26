@@ -1,0 +1,10 @@
+description = "需求分析和設計規劃 → superpowers:brainstorming (arg: 功能描述)"
+prompt = """
+Read and follow the brainstorming skill:
+!{cat .gemini/skills/brainstorming/SKILL.md}
+
+Feature to analyze: {{args}}
+
+Project context:
+!{cat .gemini/GEMINI.md}
+"""

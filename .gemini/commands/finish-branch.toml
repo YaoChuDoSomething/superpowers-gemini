@@ -1,0 +1,10 @@
+description = "完成開發分支，驗證並準備合併 → superpowers:finishing-a-development-branch"
+prompt = """
+Read and follow the finishing-a-development-branch skill:
+!{cat .gemini/skills/finishing-a-development-branch/SKILL.md}
+
+Branch: !{git branch --show-current}
+Status: !{git status --short}
+Commits: !{git log --oneline -10}
+Tests: !{uv run pytest --tb=no -q 2>&1 | tail -5 || echo "pytest unavailable"}
+"""

@@ -1,0 +1,6 @@
+[submodule ".local/superpowers"]
+	path = .local/superpowers
+	url = https://github.com/obra/superpowers.git
+[submodule ".local/antigravity-awesome-skills"]
+	path = .local/antigravity-awesome-skills
+	url = https://github.com/sickn33/antigravity-awesome-skills.git
